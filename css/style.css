@@ -1,0 +1,242 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  color: #264065;
+}
+
+p {
+  color: #909090;
+}
+
+a {
+  color: #264065;
+}
+
+.button {
+  display: inline-block;
+  padding: 14px 36px;
+  background-color: #264065;
+  color: white;
+  border-radius: 32px;
+  text-decoration: none;
+  font-weight: 400;
+}
+
+section.hero {
+  margin-bottom: 32px;
+}
+
+div.hero-texto {
+  padding-top: 130px;
+  max-width: 809px;
+}
+div.hero-texto h1 {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 80px;
+  padding-bottom: 32px;
+}
+div.hero-texto p {
+  width: 760px;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 40px;
+  padding-bottom: 16px;
+}
+
+div.play {
+  display: flex;
+  align-items: center;
+}
+
+div.play-video {
+  display: flex;
+  align-items: center;
+}
+div.play-video img.play {
+  position: relative;
+  top: 20px;
+  left: 20px;
+}
+
+.contenedor {
+  position: relative;
+  padding-left: 160px;
+  padding-right: 160px;
+  background-image: linear-gradient(to right, #faf8f5 68%, #a9d6cb 38%);
+  height: 820px;
+  z-index: 0;
+}
+.contenedor img.spa {
+  position: absolute;
+  width: 32%;
+  height: auto;
+  top: 60px;
+  right: 135px;
+  z-index: 1;
+}
+.contenedor img.woman {
+  position: absolute;
+  width: 76%;
+  height: auto;
+  top: 32px;
+  right: -3px;
+  z-index: 2;
+}
+
+header {
+  position: relative;
+  z-index: 10;
+  padding-top: 33px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header .principal {
+  display: flex;
+}
+header .principal ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  gap: 56px;
+}
+header .principal a {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 400;
+}
+header .principal img.donw {
+  width: 21px;
+  margin: 0;
+  padding: 0;
+}
+header aside {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+header aside img {
+  width: 32px;
+  height: 32px;
+}
+
+html * {
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  max-width: 1920px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+img {
+  max-width: 100%;
+}
+
+a:hover {
+  color: #a9d6cb;
+}
+
+a.sign-in:hover {
+  color: #ffffff;
+}
+
+img.play:hover {
+  transform: scale(1.3);
+}
+
+div.tratamiento {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 72px;
+  width: 579px;
+  height: 220px;
+  border-radius: 16px;
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 32px;
+}
+
+article.tratamiento-card {
+  display: grid;
+}
+article.tratamiento-card img {
+  justify-self: center;
+  width: 56px;
+  padding-bottom: 24px;
+}
+article.tratamiento-card h3 {
+  font-size: 36px;
+  justify-self: center;
+  font-weight: 500;
+  padding-bottom: 16px;
+}
+article.tratamiento-card p {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+section.testimonios {
+  position: relative;
+  z-index: 3;
+  pointer-events: none;
+}
+section.testimonios article.testimonio-card1,
+section.testimonios article.testimonio-card2 {
+  position: fixed;
+  width: 360px;
+  height: 247px;
+  background-color: rgba(255, 255, 255, 0.5);
+  -webkit-backdrop-filter: blur(10px);
+          backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  pointer-events: auto;
+}
+section.testimonios article.testimonio-card1 img.check,
+section.testimonios article.testimonio-card2 img.check {
+  width: 32px;
+  height: 21px;
+  display: block;
+  flex-shrink: 0;
+  margin: 0;
+}
+section.testimonios article.testimonio-card1 p,
+section.testimonios article.testimonio-card2 p {
+  color: #070D15;
+  font-weight: 400;
+  line-height: 27px;
+  width: 323px;
+  text-align: left;
+}
+section.testimonios article.testimonio-card1 span,
+section.testimonios article.testimonio-card2 span {
+  color: #264065;
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 27px;
+  display: block;
+  margin: 0;
+  text-align: left;
+}
+section.testimonios article.testimonio-card1 {
+  right: 200px;
+  bottom: 430px;
+}
+section.testimonios article.testimonio-card2 {
+  right: 350px;
+  bottom: 100px;
+}/*# sourceMappingURL=style.css.map */

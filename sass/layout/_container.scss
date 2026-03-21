@@ -1,0 +1,30 @@
+@use "../abstracts/variables" as v;
+
+.contenedor {
+  position: relative;
+  padding-left: 160px;
+  padding-right: 160px;
+  background-image: linear-gradient(
+    to right,
+    v.$color-fondo1 68%,
+    v.$color-fondo2 38%
+  );
+  height:820px; 
+  z-index: 0;
+  img.spa {
+    position: absolute;
+    width: 32%;
+    height: auto;
+    top: 60px;
+    right: 135px;
+    z-index: 1;
+  }
+  img.woman {
+    position: absolute;
+    width: 76%;
+    height: auto;
+    top: 32px;
+    right: -3px;
+    z-index: 2;
+  }
+}

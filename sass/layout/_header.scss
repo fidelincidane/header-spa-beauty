@@ -1,0 +1,39 @@
+@use "../abstracts/mixins";
+
+header {
+  position: relative;
+  z-index: 10;
+  padding-top: 33px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  .principal {
+    display: flex;
+    ul {
+      @include mixins.reset-list();
+      display: flex;
+      gap: 56px;
+    }
+
+    a {
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 400;
+    }
+    img.donw {
+      width: 21px;
+      margin: 0;
+      padding: 0;
+    }
+  }
+
+  aside {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    img {
+      width: 32px;
+      height: 32px;
+    }
+  }
+}

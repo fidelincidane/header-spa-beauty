@@ -1,0 +1,44 @@
+
+  
+  
+  div.tratamiento{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 72px; ;
+    width: 579px;
+    height: 220px;
+    border-radius: 16px;
+    background-color:#FFFFFFCC;
+    padding: 32px;
+    }
+    article.tratamiento-card{
+      display: grid;
+      
+      img{
+        justify-self: center;
+        width: 56px;
+        padding-bottom: 24px;
+       
+      }
+      h3{
+        font-size: 36px;
+        justify-self: center;
+        font-weight: 500;
+        padding-bottom: 16px;
+
+      }
+      p{
+        
+         text-align: center;
+         font-size: 14px;
+         font-weight: 400;
+
+      }
+    
+    
+      
+    
+          
+      
+    
+  }
