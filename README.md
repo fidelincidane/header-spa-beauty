@@ -6,6 +6,10 @@ Landing page de spa/beauty construida con **HTML + Sass + Vite**, pensada para d
 
 👉 **Ver sitio publicado:** [https://fidelincidane.github.io/header-spa-beauty/](https://fidelincidane.github.io/header-spa-beauty/)
 
+## Captura del proyecto 📸
+
+![Captura de Header Spa Beauty](./img/captura-home.png)
+
 ## Tecnologias 🛠️
 
 - **Frontend:** HTML5 + JavaScript (ES Modules)
